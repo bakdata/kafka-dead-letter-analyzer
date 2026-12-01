@@ -13,7 +13,7 @@ streamsBootstrap-bom = { group = "com.bakdata.kafka", name = "streams-bootstrap-
 streamsBootstrap-largeMessage = { group = "com.bakdata.kafka", name = "streams-bootstrap-large-messages" }
 streamsBootstrap-cli = { group = "com.bakdata.kafka", name = "streams-bootstrap-cli" }
 bruteForce-serde = { group = "com.bakdata.kafka", name = "brute-force-serde", version = "2.1.0" }
-jool = { group = "org.jooq", name = "jool", version = "0.9.15" }
+jool = { group = "org.jooq", name = "jool", version = "0.9.16" }
 log4j-slf4j2 = { group = "org.apache.logging.log4j", name = "log4j-slf4j2-impl", version = "2.26.1" }
 
 junit-platform-launcher = { group = "org.junit.platform", name = "junit-platform-launcher" }
