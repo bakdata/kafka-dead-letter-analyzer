@@ -22,9 +22,9 @@ assertj = { group = "org.assertj", name = "assertj-core", version = "3.27.7" }
 streamsBootstrap-test = { group = "com.bakdata.kafka", name = "streams-bootstrap-test" }
 
 [plugins]
-release = { id = "com.bakdata.release", version = "2.2.1" }
-sonar = { id = "com.bakdata.sonar", version = "2.2.1" }
-sonatype = { id = "com.bakdata.sonatype", version = "2.2.1" }
+release = { id = "com.bakdata.release", version = "2.2.2" }
+sonar = { id = "com.bakdata.sonar", version = "2.2.2" }
+sonatype = { id = "com.bakdata.sonatype", version = "2.2.2" }
 lombok = { id = "io.freefair.lombok", version = "9.8.3" }
-jib = { id = "com.bakdata.jib", version = "2.2.1" }
+jib = { id = "com.bakdata.jib", version = "2.2.2" }
 avro = { id = "com.bakdata.avro", version = "2.0.1" }
